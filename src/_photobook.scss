@@ -1,0 +1,56 @@
+@use "./variables";
+
+.photobook {
+  &__item {
+    &-text {
+      position: relative;
+    }
+  }
+
+  &__image {
+    width: 100%;
+    height: 547px;
+  }
+
+  &__title {
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 15px;
+    letter-spacing: 0.13em;
+
+    color: variables.$secondary-color;
+  }
+
+  &__subtitle {
+    margin: 0 0 100px 0;
+
+    font-weight: 700;
+    font-size: 30px;
+  }
+
+  &__secondary-title {
+    margin: 0 0 10px 0;
+
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 15px;
+
+    color: variables.$light-color;
+
+    letter-spacing: 0.13em;
+  }
+
+  &__secondary-subtitle {
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 31px;
+
+    color: variables.$light-color;
+  }
+
+  &__textbox {
+    position: absolute;
+    bottom: 60px;
+    left: 50px;
+  }
+}
